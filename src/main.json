@@ -1,0 +1,18 @@
+#include <Geode/Geode.hpp>
+
+#include "controller/GYRAController.hpp"
+
+using namespace geode::prelude;
+
+namespace gyra {
+
+GYRAController& controller() {
+    static GYRAController instance;
+    return instance;
+}
+
+} // namespace gyra
+
+$on_mod(Loaded) {
+    log::info("[GYRA] GYRA Frame Window loaded");
+}
