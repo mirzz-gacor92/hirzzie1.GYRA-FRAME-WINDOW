@@ -1,0 +1,16 @@
+GYRA FRAME WINDOW - BUILD STATUS
+================================
+
+Checks completed in this environment:
+- mod.json parsed as valid JSON.
+- All project-relative quoted includes resolve to existing files.
+- Core non-Geode C++ modules passed Clang C++23 syntax checking.
+- Recorder -> CSV -> MacroImport -> FrameAnalyzer -> FrameCounter smoke test passed.
+
+Not completed:
+- Full Geode SDK compile/link.
+- Android arm64 packaging (.geode / .so).
+- In-game testing on Geometry Dash 2.2081.
+
+Reason: the matching Geode SDK, Geode CLI, Android NDK, and Android build toolchain were not available in this environment.
+Do not treat this ZIP as a compiled or in-game-tested mod.

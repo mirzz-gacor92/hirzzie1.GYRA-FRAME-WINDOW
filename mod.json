@@ -1,0 +1,18 @@
+
+{
+    "geode": "v5.11.2",
+    "gd": {
+        "android": "2.2081"
+    },
+    "id": "mirza.gyra_frame_window",
+    "name": "GYRA Frame Window",
+    "version": "v1.0.0",
+    "developer": "hirzze",
+    "description": "Geometry Dash input recording, macro management, click statistics and frame timing analysis tools.",
+    "tags": [
+        "gameplay",
+        "utility",
+        "customization",
+        "cheat"
+    ]
+}
